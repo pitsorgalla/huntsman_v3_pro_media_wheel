@@ -1,4 +1,4 @@
-# Mediawheel Sync
+# Razer Huntsman v3 Pro Mediawheel Sync Tool
 
 Turn your keyboard volume wheel to adjust background music while you play. Set Spotify to 30%, switch to YouTube, and the browser follows at 30%. Your Windows master volume and standalone game audio stay where you left them.
 
